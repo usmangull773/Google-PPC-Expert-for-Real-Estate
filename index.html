@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google PPC for Toyin Buys Houses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a1210;
+    --bg2:#0d1714;
+    --card:#101a16;
+    --card2:#13201b;
+    --line:#22332c;
+    --line2:#2c4038;
+    --ink:#eaf2ee;
+    --mut:#93a79d;
+    --mut2:#6f857a;
+    --gold:#e6c15a;
+    --gold2:#f0d074;
+    --green:#43c07a;
+    --greenbg:rgba(67,192,122,.12);
+    --red:#ff6058;
+    --redbg:rgba(255,96,88,.11);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      linear-gradient(rgba(43,64,56,.16) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(43,64,56,.16) 1px,transparent 1px);
+    background-size:46px 46px;
+    background-position:center top;
+  }
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+  .display{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05}
+  .mono{font-family:'IBM Plex Mono',monospace}
+  b,strong{font-weight:700;color:#fff}
+  .red{color:var(--red)}
+  .green{color:var(--green)}
+  .gold{color:var(--gold)}
+
+  /* ---------- HERO ---------- */
+  header{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:22px;
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .hero h1{font-size:41px;color:#fff}
+  .hero h1 .gold{color:var(--gold)}
+  .hero p.lede{margin-top:20px;font-size:17px;color:var(--mut);max-width:100%}
+  .hero p.lede b{color:#fff}
+
+  /* snapshot panel (the hook) */
+  .snap{
+    background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line2);border-radius:var(--radius);
+    padding:22px 22px 18px;box-shadow:0 24px 60px -30px rgba(0,0,0,.8)
+  }
+  .snap .snaphd{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .snap .snaphd span{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut2)}
+  .snap .live{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--green);font-family:'IBM Plex Mono',monospace}
+  .snap .live i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);display:inline-block}
+  .row{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+  .row:first-of-type{border-top:none}
+  .row .led{width:9px;height:9px;border-radius:50%;flex:none}
+  .row .led.r{background:var(--red);box-shadow:0 0 8px rgba(255,96,88,.7)}
+  .row .led.g{background:var(--green);box-shadow:0 0 8px rgba(67,192,122,.7)}
+  .row .lbl{font-size:13.5px;color:var(--ink);flex:1}
+  .row .val{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.02em}
+  .row .val.r{color:var(--red)}
+  .row .val.g{color:var(--green)}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  .sechead{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start;margin-bottom:34px}
+  .sechead h2{font-size:27px;color:#fff}
+  .sechead .kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+  .sechead p{font-size:16px;color:var(--mut)}
+  .sechead p b{color:#fff}
+
+  /* audit cards */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .find{
+    background:var(--card);border:1px solid var(--line);border-left:3px solid var(--red);
+    border-radius:14px;padding:20px 22px;transition:transform .18s ease,border-color .18s ease
+  }
+  .find:hover,.phase:hover{transform:translateY(-3px);border-color:var(--line2)}
+  .phase{transition:transform .18s ease,border-color .18s ease}
+  .find .tag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:9px}
+  .find h3{font-size:16.5px;color:#fff;font-weight:700;margin-bottom:7px;font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.01em}
+  .find p{font-size:14px;color:var(--mut)}
+
+  .moneybar{
+    margin-top:16px;background:var(--redbg);border:1px solid rgba(255,96,88,.25);
+    border-radius:14px;padding:18px 22px;font-size:15px;color:var(--ink)
+  }
+  .moneybar b{color:#fff}
+
+  /* sample: browser frame + ad */
+  .samples{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}
+  .frame{background:var(--card);border:1px solid var(--line2);border-radius:14px;overflow:hidden}
+  .frame .bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#0c1512;border-bottom:1px solid var(--line)}
+  .frame .bar i{width:9px;height:9px;border-radius:50%;background:#33463d}
+  .frame .bar .url{margin-left:10px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--mut2)}
+  .lp{padding:24px 22px}
+  .lp .badge{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(230,193,90,.35);border-radius:999px;padding:4px 10px;margin-bottom:14px}
+  .lp h4{font-family:'Bricolage Grotesque',sans-serif;font-size:22px;color:#fff;line-height:1.15;margin-bottom:10px}
+  .lp p.sub{font-size:13.5px;color:var(--mut);margin-bottom:16px}
+  .field{background:#0b1310;border:1px solid var(--line2);border-radius:9px;padding:11px 13px;font-size:13px;color:var(--mut2);margin-bottom:9px}
+  .cta{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#20180a;font-weight:700;text-align:center;border-radius:9px;padding:12px;font-size:14.5px;margin-top:4px;font-family:'Bricolage Grotesque',sans-serif}
+  .trust{display:flex;gap:14px;margin-top:14px;font-size:11.5px;color:var(--mut2);flex-wrap:wrap}
+  .trust span{display:flex;align-items:center;gap:5px}
+  .trust .ck{color:var(--green);font-weight:700}
+
+  .adcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column}
+  .adcard .caption{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut2);margin-bottom:14px}
+  .searchad{background:#0b1310;border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+  .searchad .adline{display:flex;align-items:center;gap:8px;font-size:12px;margin-bottom:6px}
+  .searchad .adline .ad{color:var(--gold);font-weight:700;font-family:'IBM Plex Mono',monospace}
+  .searchad .adline .dom{color:var(--mut)}
+  .searchad .title{color:#7cb3ff;font-size:16px;font-weight:600;line-height:1.25;margin-bottom:6px}
+  .searchad .desc{font-size:13px;color:var(--mut)}
+  .searchad .sites{display:flex;gap:16px;margin-top:10px;flex-wrap:wrap}
+  .searchad .sites a{color:#7cb3ff;font-size:12.5px;text-decoration:none}
+  .adnote{margin-top:auto;padding-top:16px;font-size:13px;color:var(--mut)}
+  .adnote b{color:#fff}
+
+  /* roadmap high-level */
+  .road{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .phase{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px;position:relative;display:flex;flex-direction:column}
+  .phase .no{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--gold);letter-spacing:.1em;margin-bottom:12px}
+  .phase h3{font-family:'Bricolage Grotesque',sans-serif;font-size:16px;color:#fff;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+  .phase p{font-size:13px;color:var(--mut)}
+  .phase .out{margin-top:auto;padding-top:14px;font-size:12px;color:var(--green);font-family:'IBM Plex Mono',monospace;display:flex;align-items:flex-start;gap:7px}
+  .phase .out span{color:var(--green)}
+
+  /* close / audit */
+  .close{padding:60px 0 72px;border-bottom:none}
+  .closebox{
+    background:linear-gradient(135deg,#12201b,#0e1814);
+    border:1px solid var(--line2);border-radius:20px;padding:40px 40px;
+    display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center;
+    box-shadow:0 30px 70px -40px rgba(0,0,0,.9)
+  }
+  .closebox .kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .closebox h2{font-family:'Bricolage Grotesque',sans-serif;font-size:29px;color:#fff;line-height:1.1;margin-bottom:14px;letter-spacing:-.02em}
+  .closebox p{font-size:16px;color:var(--mut)}
+  .closebox p b{color:#fff}
+  .stamp{border:1px solid var(--line2);border-radius:16px;padding:24px;text-align:center;background:#0b1310}
+  .stamp .big{font-family:'Bricolage Grotesque',sans-serif;font-size:44px;font-weight:800;color:var(--gold);line-height:1}
+  .stamp .lbl{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-top:10px}
+
+  @media (max-width:860px){
+    .hero,.sechead,.samples,.closebox{grid-template-columns:1fr;gap:26px}
+    .grid2,.road{grid-template-columns:1fr}
+    .hero h1{font-size:34px}
+    header{padding:44px 0 36px}
+    .wrap{padding:0 20px}
+    .closebox{padding:30px 24px}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot"></span> Google PPC &nbsp;·&nbsp; Real Estate &nbsp;·&nbsp; Riverside, CA</div>
+    <div class="hero">
+      <div>
+        <h1 class="display">Before you spend another dollar on Google, <span class="gold">it needs to be measurable.</span></h1>
+        <p class="lede">I went through <b>toyinbuyshouses.com</b> the way a paid campaign would run through it. The offer is strong and the market is there. The problem is underneath: right now there is <b>no way to tell which clicks turn into calls, forms, or actual closed deals</b>. That single gap is what quietly wastes ad budget in this business.</p>
+      </div>
+
+      <div class="snap">
+        <div class="snaphd">
+          <span>Snapshot · toyinbuyshouses.com</span>
+          <span class="live"><i></i> live check</span>
+        </div>
+        <div class="row"><span class="led r"></span><span class="lbl">Google Ads conversion tracking</span><span class="val r">NOT SET UP</span></div>
+        <div class="row"><span class="led r"></span><span class="lbl">Call tracking on (951) 344-1642</span><span class="val r">NOT SET UP</span></div>
+        <div class="row"><span class="led r"></span><span class="lbl">Retargeting / remarketing pixel</span><span class="val r">MISSING</span></div>
+        <div class="row"><span class="led r"></span><span class="lbl">Live Google Ads campaigns</span><span class="val r">NONE RUNNING</span></div>
+        <div class="row"><span class="led r"></span><span class="lbl">Testimonials page</span><span class="val r">EMPTY</span></div>
+        <div class="row"><span class="led g"></span><span class="lbl">Analytics installed</span><span class="val g">YES</span></div>
+        <div class="row"><span class="led g"></span><span class="lbl">Lead form + source capture</span><span class="val g">PRESENT</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- AUDIT / WHERE THE MONEY LEAKS -->
+<section>
+  <div class="wrap">
+    <div class="sechead">
+      <div>
+        <div class="kicker">What I found</div>
+        <h2 class="display">Where the money leaks</h2>
+      </div>
+      <p>None of this is about the offer, that part works. These are the gaps that decide whether paid traffic turns into <b>booked, qualified sellers</b> or just spend. Each one is fixable, and fixing them is where the return comes from.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="find">
+        <div class="tag">Alert 01</div>
+        <h3>Your ad spend can't be measured</h3>
+        <p>With no <b>conversion tracking</b> in place, you can't see which clicks become calls, form fills, or real deals. Every optimization decision would be a guess, and budget flows to keywords that only look busy.</p>
+      </div>
+      <div class="find">
+        <div class="tag">Alert 02</div>
+        <h3>The phone is your best asset, and it's invisible</h3>
+        <p>Most motivated sellers <b>call</b> before they fill a form. Right now a call driven by an ad looks identical to any other call, so there is no way to know your true cost per lead or double down on what works.</p>
+      </div>
+      <div class="find">
+        <div class="tag">Alert 03</div>
+        <h3>Nothing runs, and nothing is remembered</h3>
+        <p>There are <b>no live campaigns</b> and <b>no retargeting</b> in place, so every seller who visits and does not act on the first click is gone for good, instead of being followed and re-engaged.</p>
+      </div>
+      <div class="find">
+        <div class="tag">Alert 04</div>
+        <h3>The first impression works against you</h3>
+        <p>An <b>empty testimonials page</b> and a weak public rating quietly cost trust with sellers who are deciding who to hand their biggest asset to. Cold paid clicks feel this fastest.</p>
+      </div>
+    </div>
+
+    <div class="moneybar">
+      In this market a single seller lead can run <b>$200 to $1,500</b>, and one closed deal is worth <b>thousands</b>. Without tracking, you can't tell a cheap lead from an expensive one, so the budget can't be aimed. <b class="gold">Measurement is not a nice-to-have here, it is the whole game.</b>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE / THE FIX YOU CAN SEE -->
+<section>
+  <div class="wrap">
+    <div class="sechead">
+      <div>
+        <div class="kicker">What it should look like</div>
+        <h2 class="display">The click, and where it lands</h2>
+      </div>
+      <p>A quick picture of the other side, a <b>message-matched page</b> built to convert paid seller traffic, and the kind of <b>high-intent ad</b> that should send them there. Same offer you already have, aimed and built to turn clicks into calls.</p>
+    </div>
+
+    <div class="samples">
+      <div class="frame">
+        <div class="bar"><i></i><i></i><i></i><span class="url">sell.toyinbuyshouses.com/riverside</span></div>
+        <div class="lp">
+          <span class="badge">Seller landing page</span>
+          <h4>Sell Your Riverside House Fast. Any Condition, Cash in 7 Days.</h4>
+          <p class="sub">No fees, no repairs, no agents. Get a fair no-obligation cash offer within 24 hours.</p>
+          <div class="field">Property address</div>
+          <div class="field">Phone number</div>
+          <div class="cta">Get My Fair Cash Offer</div>
+          <div class="trust">
+            <span><span class="ck">✓</span> Local &amp; family-owned</span>
+            <span><span class="ck">✓</span> 400+ homes bought</span>
+            <span><span class="ck">✓</span> You pick the closing date</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="adcard">
+        <div class="caption">High-intent Google search ad</div>
+        <div class="searchad">
+          <div class="adline"><span class="ad">Ad</span><span class="dom">toyinbuyshouses.com/riverside</span></div>
+          <div class="title">Sell Your House Fast in Riverside | Fair Cash Offer in 24 Hours</div>
+          <div class="desc">We buy houses in any condition, no fees or repairs. Get a no-obligation cash offer and close in as little as 7 days. Talk to a real buyer today.</div>
+          <div class="sites">
+            <a href="#">How It Works</a>
+            <a href="#">Get My Offer</a>
+            <a href="#">Call Now</a>
+          </div>
+        </div>
+        <p class="adnote">Every one of these clicks and calls gets <b class="green">tied back to the exact keyword</b>, so you finally see what a real seller lead costs, and what it is worth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP HIGH LEVEL -->
+<section>
+  <div class="wrap">
+    <div class="sechead">
+      <div>
+        <div class="kicker">The approach</div>
+        <h2 class="display">The build, at a high level</h2>
+      </div>
+      <p>Four phases, in order. Not a task list, the structure behind it. The point is simple: <b>fix the foundation first, then spend</b>, so every dollar after that is working toward booked deals, not clicks.</p>
+    </div>
+
+    <div class="road">
+      <div class="phase">
+        <div class="no">01</div>
+        <h3>Measurement foundation</h3>
+        <p>Conversion tracking, call tracking, and clean lead attribution put in place first.</p>
+        <div class="out"><span>▸</span> Every call, form &amp; deal traced to its keyword</div>
+      </div>
+      <div class="phase">
+        <div class="no">02</div>
+        <h3>Landing &amp; trust</h3>
+        <p>A seller page built to convert paid clicks, backed by real proof and reviews.</p>
+        <div class="out"><span>▸</span> More leads from the same spend</div>
+      </div>
+      <div class="phase">
+        <div class="no">03</div>
+        <h3>Campaign build</h3>
+        <p>High-intent seller keywords, tight negatives, and a Riverside-first geo, structured for quality over volume.</p>
+        <div class="out"><span>▸</span> Budget aimed at real motivated sellers</div>
+      </div>
+      <div class="phase">
+        <div class="no">04</div>
+        <h3>Speed &amp; retargeting</h3>
+        <p>Instant lead follow-up plus retargeting to win back the sellers who don't act first time.</p>
+        <div class="out"><span>▸</span> Fewer leads slip away</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSE / AUDIT -->
+<section class="close">
+  <div class="wrap">
+    <div class="closebox">
+      <div>
+        <div class="kicker">Next step</div>
+        <h2>The full picture, in 24 hours.</h2>
+        <p>What you see here is the surface. Give me the go-ahead and within <b>24 hours</b> I'll hand you a <b>complete audit</b> of your setup, what is leaking, what to fix first, and the numbers behind each call. No cost, no obligation, yours to keep either way.</p>
+      </div>
+      <div class="stamp">
+        <div class="big">24h</div>
+        <div class="lbl">Full audit delivered</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
